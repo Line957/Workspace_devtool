@@ -13,7 +13,7 @@ LICENSE = "CLOSED"
 LIC_FILES_CHKSUM = ""
 
 
-inherit pkgconfig
+inherit pkgconfig update-rc.d
 
 DEPENDS = "libgpiod (<2.0)"
 
@@ -40,3 +40,7 @@ do_install () {
 	oe_runmake install INSTALL_DIR=${D}
 }
 
+# Déclaration du script d’init
+INITSCRIPT_PACKAGES = "${PN}"
+INITSCRIPT_NAME = "esme-gpio-toggle"
+INITSCRIPT_PARAMS = "start 99 5 2 . stop 20 0 1 6 ."
