@@ -18,7 +18,7 @@ inherit pkgconfig update-rc.d
 DEPENDS = "libgpiod (<2.0)"
 
 # No information for SRC_URI yet (only an external source tree was specified)
-SRC_URI = ""
+SRC_URI = "git://github.com/Line957/esme-gpio-toggle.git";protocol=https;branch=master"
 
 
 # NOTE: this is a Makefile-only piece of software, so we cannot generate much of the
